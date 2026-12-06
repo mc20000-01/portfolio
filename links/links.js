@@ -7,7 +7,7 @@ const links = [
         "roturassistant.com",
         "https://static.roturassistant.com/promo/RA_88x31.png",
     ],
-    ["sable.sdisk.us", "https://sable.sdisk.us/"],
+    ["sable.sdisk.us", "https://sable.sdisk.us/s/assets/button.svg"],
 ];
 
 const div = document.getElementById("buttons");
