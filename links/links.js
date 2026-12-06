@@ -26,3 +26,14 @@ for (const [site, img] of links) {
     a.appendChild(i);
     div.appendChild(a);
 }
+
+const copyButton = document.getElementById("copyButton");
+const buttonHtml = `<a href="https://sdisk.us" target="_blank"><img src="https://sdisk.us/assets/site-button5.gif" height="31" width="88" alt="sdisk.us site button"></a>`;
+copyButton.addEventListener("click", (event) => {
+    event.preventDefault();
+    navigator.clipboard.writeText(buttonHtml);
+    copyButton.textContent = "Copied!";
+    setTimeout(() => {
+        copyButton.textContent = "add it to your website!!";
+    }, 3000);
+});
