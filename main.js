@@ -26,7 +26,7 @@ const songs = [
   "08-ghost-king-appears.mp3",
   "09-ghost-gang-theme.mp3",
   "10-ghost-dance.mp3",
-  "11-octochet-theme.mp3",
+  "11-octochef-theme.mp3",
   "12-mecha-raccoon-theme.mp3",
   "13-ghost-king-theme.mp3",
   "14-final-battle.mp3",

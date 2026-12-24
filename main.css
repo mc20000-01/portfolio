@@ -154,7 +154,8 @@ a.text:focus-visible {
 
 a.text:hover {
   color: #ffffff;
-  border-rgb(255, 255, 255)color: currentColor;
+  border-color: #ffffff;
+  color: currentColor;
 }
 
 p {
