@@ -175,3 +175,11 @@ mcmusic-bar {
 .buttons {
   gap: 20px;
 }
+
+u {
+  letter-spacing: -30%;
+}
+
+.hidden {
+  visibility: hidden;
+}
